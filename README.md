@@ -85,7 +85,6 @@ E-mail: cnvxlns@gmail.com, okmac03@pusan.ac.kr
 
 
 
-[![Top Langs](https://vercel.app)](https://github.com/cnvxlns)
-
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cnvxlns&layout=compact)](https://github.com/cnvxlns)
 
 
